@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 2 - Task 1</title>
+  </head>
+  <body>
+    <p id="para"></p>
+
+    <script>
+      const names = ["An", "Binh", "Cuong", "Dung", "Em", "Phong"];
+      const para = document.querySelector("#para");
+
+      function chooseName() {
+        const randomNumber = Math.floor(Math.random() * names.length);
+        para.textContent = names[randomNumber];
+      }
+
+      chooseName();
+    </script>
+  </body>
+</html>
